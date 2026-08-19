@@ -2,13 +2,13 @@
 
 ## 项目简介
 
-SmartBox 是一个基于 ARM Linux 平台的嵌入式多媒体应用盒子，运行在正点原子 STM32F407ZGT6 最小系统板上，配备 2.8 寸 TFT LCD 触摸液晶屏。
+SmartBox 是一个基于 ARM Linux 平台的嵌入式多媒体应用盒子，运行在树莓派 5 上，配备 TFT LCD 触摸液晶屏。
 
 ## 核心技术
 
 - **开发环境**: VMware + Ubuntu, VSCode
 - **编程语言**: C语言
-- **目标平台**: ARM Linux (STM32F407ZGT6)
+- **目标平台**: 树莓派 5 (ARM Linux)
 - **核心技术**: 多进程/多线程、管道通信、双向循环链表、mplayer 移植
 
 ## 系统架构
@@ -139,9 +139,8 @@ make
 
 ## 硬件要求
 
-- 正点原子 STM32F407ZGT6 最小系统板
-- Mini高速DAP仿真器
-- 2.8寸TFT LCD模块触摸液晶屏 (通过32Pin的FPC排线连接)
+- 树莓派 5 (ARM Linux)
+- TFT LCD 触摸液晶屏
 - 屏幕分辨率: 800x480
 
 ## 软件依赖

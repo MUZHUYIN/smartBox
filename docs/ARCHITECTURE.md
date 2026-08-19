@@ -28,7 +28,6 @@ SmartBox（智能魔方应用盒子）是一个运行在 ARM Linux 嵌入式平�
 
 | 平台 | 处理器 | 内存 | 显示 |
 |------|--------|------|------|
-| STM32F407ZGT6 | ARM Cortex-M4 | 192KB SRAM | 800×480 LCD |
 | 树莓派 5 | ARM Cortex-A76 | 4GB LPDDR4X | HDMI/LCD |
 | 其他 ARM Linux | ARMv7/ARMv8 | ≥128MB | 帧缓冲区 |
 

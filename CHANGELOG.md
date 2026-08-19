@@ -114,7 +114,6 @@ smartBox/
 
 #### 目标平台
 
-- STM32F407ZGT6 开发板
 - 树莓派 5
 - 其他 ARM Linux 设备
 
