@@ -1,0 +1,11 @@
+# 编译产物
+obj/
+bin/
+*.o
+
+# Visual Studio 缓存
+.vs/
+
+# 临时文件
+*.tmp
+*.swp
